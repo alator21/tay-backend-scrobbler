@@ -16,6 +16,10 @@ multi-arch Docker image.
 
 1. **Last.fm API account.** Create one at https://www.last.fm/api/account/create
    (the callback URL can stay empty) and note the API key and shared secret.
+   Since 1 December 2026, creating a key requires
+   [Last.fm Pro](https://www.last.fm/pro), but you don't need to keep paying:
+   keys created before that date, or while subscribed, keep scrobbling for free
+   ([announcement](https://support.last.fm/t/api-update-pro-will-not-be-required-to-use-scrobbling-methods/121188)).
 2. **YouTube Music cookie.** See [Getting the cookie](#getting-the-cookie).
 3. **Configure.** In a new directory, create `compose.yaml`:
 
